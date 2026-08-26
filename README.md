@@ -1,6 +1,6 @@
 # Awesome-Help-Desk
 
-# Top Help Desk Tools Ecosystem
+## Top Help Desk Tools Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Customer Support, Help Desk Ticketing, Shared Inboxes, Omnichannel Support & Service Automation*  
