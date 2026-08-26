@@ -24,95 +24,38 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-- **[Zendesk](https://www.zendesk.com/)**  
-  Enterprise customer-service and help desk platform providing omnichannel ticketing, agent workspace, knowledge base, automation, reporting, AI, and customer-service operations.
-
-- **[Freshdesk](https://www.freshworks.com/freshdesk/)**  
-  Cloud help desk platform offering ticket management, automation, knowledge base, SLA management, omnichannel support, reporting, and AI-assisted customer service.
-
-- **[Help Scout](https://www.helpscout.com/)**  
-  Customer-support platform centered around shared inboxes, email-based support, knowledge bases, customer profiles, workflows, and lightweight service operations.
-
-- **[Intercom](https://www.intercom.com/)**  
-  Customer-service and conversational-support platform combining messaging, help desk functionality, AI agents, knowledge bases, automation, and customer engagement.
-
-- **[Kayako](https://www.kayako.com/)**  
-  Customer-support platform focused on conversational ticketing, customer conversations, help center functionality, and support-team collaboration.
-
-- **[Zoho Desk](https://www.zoho.com/desk/)**  
-  Omnichannel help desk platform offering ticket management, automation, SLAs, knowledge management, analytics, AI assistance, and integrations across the Zoho ecosystem.
-
-- **[LiveAgent](https://www.liveagent.com/)**  
-  Omnichannel customer-support platform combining ticketing, live chat, call-center functionality, social messaging, knowledge bases, and automation.
-
-- **[Groove](https://www.groovehq.com/)**  
-  Customer-support platform centered around shared inboxes, ticket management, knowledge bases, automation, and customer communication.
-
-- **[Front](https://front.com/)**  
-  Collaborative customer-operations platform combining shared inboxes, email, messaging, workflow automation, ticketing, analytics, and team collaboration.
-
-- **[Gorgias](https://www.gorgias.com/)**  
-  Help desk and customer-service platform particularly focused on ecommerce, integrating support tickets, live chat, social channels, automation, and ecommerce customer/order data.
-
-- **[HubSpot Service Hub](https://www.hubspot.com/products/service)**  
-  Customer-service platform providing ticketing, shared inboxes, knowledge bases, customer portals, automation, reporting, and AI capabilities integrated with HubSpot CRM.
-
-- **[Salesforce Service Cloud](https://www.salesforce.com/service/)**  
-  Enterprise customer-service platform supporting case management, omnichannel service, knowledge, automation, AI, contact-center workflows, and CRM integration.
-
-- **[Jira Service Management](https://www.atlassian.com/software/jira/service-management)**  
-  Service-management platform supporting service requests, incident management, knowledge bases, workflows, automation, and customer portals.
-
-- **[HappyFox](https://www.happyfox.com/)**  
-  Cloud help desk platform providing ticketing, knowledge management, automation, SLA management, reporting, and omnichannel customer support.
-
-- **[Kustomer](https://www.kustomer.com/)**  
-  CRM-oriented customer-service platform providing conversation-centric support, omnichannel communication, automation, customer timelines, and AI.
-
-- **[Crisp](https://crisp.chat/)**  
-  Customer messaging and support platform combining shared inboxes, live chat, knowledge bases, automation, chatbots, and customer communication.
-
-- **[Dixa](https://www.dixa.com/)**  
-  Customer-service platform combining conversations across email, chat, phone, and messaging channels with routing, analytics, and agent workflows.
-
-- **[Gladly](https://www.gladly.com/)**  
-  Customer-service platform built around customer-centric conversation histories across voice, email, chat, social, and messaging channels.
-
-- **[Gainsight Customer Service](https://www.gainsight.com/)**  
-  Customer-success ecosystem with capabilities for customer engagement, support workflows, knowledge, digital customer experiences, and customer-health operations.
-
-- **[ProProfs Help Desk](https://www.proprofsdesk.com/)**  
-  Cloud-based help desk platform offering ticketing, shared inboxes, knowledge bases, automation, SLA management, and customer-support reporting.
-
-- **[Spiceworks Cloud Help Desk](https://www.spiceworks.com/)**  
-  Help desk and IT-support platform aimed at managing tickets, IT requests, users, devices, and internal service operations.
-
-- **[SysAid](https://www.sysaid.com/)**  
-  IT service management and help desk platform providing ticketing, asset management, automation, knowledge management, and AI-assisted IT support.
-
-- **[ManageEngine ServiceDesk Plus](https://www.manageengine.com/products/service-desk/)**  
-  ITSM/help desk platform covering incident management, service requests, asset management, knowledge bases, automation, and reporting.
-
-- **[SolarWinds Service Desk](https://www.solarwinds.com/service-desk)**  
-  Cloud IT service management platform providing incident, service-request, asset, knowledge, workflow, and service-management capabilities.
-
-- **[TOPdesk](https://www.topdesk.com/)**  
-  Service-management platform supporting incident management, service requests, knowledge management, self-service portals, and workflow automation.
-
-- **[HaloITSM](https://www.haloitsm.com/)**  
-  IT service-management and help desk platform covering incident, request, problem, change, asset, SLA, and service-management workflows.
-
-- **[InvGate Service Desk](https://invgate.com/service-desk)**  
-  IT service desk platform providing ticketing, workflow automation, knowledge management, self-service, asset integration, and reporting.
-
-- **[JitBit HelpDesk](https://www.jitbit.com/helpdesk/)**  
-  Help desk ticketing platform providing email-to-ticket workflows, knowledge bases, automation, SLA management, and customer-support functionality.
-
-- **[UVdesk](https://www.uvdesk.com/)**  
-  Customer-support/help desk platform focused on ticketing, knowledge bases, workflows, ecommerce integrations, and omnichannel support.
-
-- **[Faveo Helpdesk](https://www.faveohelpdesk.com/)**  
-  Help desk and customer-support platform providing ticket management, knowledge bases, automation, SLA handling, and self-service capabilities.
+| Product | Description | Starting Pricing | Free Tier / Free Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Zendesk](https://www.zendesk.com/)** | Enterprise customer-service and help desk platform providing omnichannel ticketing, agent workspace, knowledge base, automation, reporting, and AI. | $55/agent/month (Suite Team, billed annually) | No permanent free plan; 14-day free trial with full Suite feature access (no credit card required). |
+| **[Freshdesk](https://www.freshworks.com/freshdesk/)** | Cloud help desk platform offering ticket management, automation, knowledge base, SLA management, omnichannel support, and reporting. | $19/agent/month (Growth, billed annually) or $0 (Free tier) | Free forever for up to 2 agents (basic email/social ticketing, knowledge base, ticket trends reporting); 14-day free trial on paid plans. |
+| **[Help Scout](https://www.helpscout.com/)** | Customer-support platform centered around shared inboxes, email-based support, knowledge bases, customer profiles, and workflows. | $25/user/month (Standard, billed annually) or $0 (Free tier) | Free forever for up to 5 users (1 shared inbox, 1 Docs site, up to 100 contacts helped/month); 15-day free trial on paid plans. |
+| **[Intercom](https://www.intercom.com/)** | Customer-service and conversational-support platform combining messaging, help desk functionality, AI agents, knowledge bases, and automation. | $29/seat/month (Essential, billed annually) | No permanent free plan; 14-day free trial with access to core shared inbox, ticketing, and customer messaging. |
+| **[Kayako](https://www.kayako.com/)** | Customer-support platform focused on conversational ticketing, customer conversations, help center functionality, and support-team collaboration. | $79/agent/month (Kayako One, billed annually) | No permanent free plan; 14-day free trial with full feature access (no credit card required). |
+| **[Zoho Desk](https://www.zoho.com/desk/)** | Omnichannel help desk platform offering ticket management, automation, SLAs, knowledge management, analytics, and Zoho ecosystem integrations. | $7/agent/month (Express, billed annually) or $0 (Free tier) | Free forever for up to 3 agents (email ticketing, private knowledge base, macros, 100 MB storage); 15-day free trial on paid plans. |
+| **[LiveAgent](https://www.liveagent.com/)** | Omnichannel customer-support platform combining ticketing, live chat, call-center functionality, social messaging, and knowledge bases. | $9/agent/month (Small Business, billed annually) or $0 (Free tier) | Free forever for 1 agent (1 email account, 1 live chat button, 1 knowledge base, 7-day ticket history); 30-day free trial on paid plans. |
+| **[Groove](https://www.groovehq.com/)** | Customer-support platform centered around shared inboxes, ticket management, knowledge bases, automation, and customer communication. | $24/user/month (Standard, billed annually) | No permanent free plan; 30-day free trial with full access to shared inboxes, knowledge base, and reporting. |
+| **[Front](https://front.com/)** | Collaborative customer-operations platform combining shared inboxes, email, messaging, workflow automation, ticketing, and analytics. | $25/seat/month (Starter, billed annually) | No permanent free plan; 14-day free trial with access to collaborative inboxes, multichannel routing, and message assignments. |
+| **[Gorgias](https://www.gorgias.com/)** | Help desk and customer-service platform focused on ecommerce, integrating support tickets, live chat, social channels, and order data. | $10/month (Starter, 50 tickets/month, billed annually) | No permanent free plan; 7-day free trial with full ecommerce integration and ticket management access. |
+| **[HubSpot Service Hub](https://www.hubspot.com/products/service)** | Customer-service platform providing ticketing, shared inboxes, knowledge bases, customer portals, automation, and CRM integration. | $15/seat/month (Starter, billed annually) or $0 (Free tier) | Free forever for unlimited users (shared inbox, basic ticketing, closed ticket reporting, 1 live chat channel); 14-day free trial on paid plans. |
+| **[Salesforce Service Cloud](https://www.salesforce.com/service/)** | Enterprise customer-service platform supporting case management, omnichannel service, knowledge, automation, and CRM integration. | $25/user/month (Starter Suite, billed annually) | No permanent free plan; 30-day free trial of Starter Suite (includes case management, email integration, and knowledge base). |
+| **[Jira Service Management](https://www.atlassian.com/software/jira/service-management)** | Service-management platform supporting service requests, incident management, knowledge bases, workflows, and customer portals. | $22.05/agent/month (Standard, billed annually) or $0 (Free tier) | Free forever for up to 3 agents (unlimited customers, 2 GB file storage, core service request & incident workflows); 7-day free trial on paid plans. |
+| **[HappyFox](https://www.happyfox.com/)** | Cloud help desk platform providing ticketing, knowledge management, automation, SLA management, and reporting. | $29/agent/month (Mighty, billed annually) | No permanent free plan; 14-day free trial with full ticketing, SLA, and automation access (no credit card required). |
+| **[Kustomer](https://www.kustomer.com/)** | CRM-oriented customer-service platform providing conversation-centric support, omnichannel communication, automation, and customer timelines. | $89/seat/month (Enterprise, billed annually) | No permanent free plan; 14-day guided trial / sandbox environment upon request. |
+| **[Crisp](https://crisp.chat/)** | Customer messaging and support platform combining shared inboxes, live chat, knowledge bases, automation, and chatbots. | $25/inbox/month (Pro, includes 4 seats, billed annually) or $0 (Basic tier) | Free forever for up to 2 agents (Basic plan: website live chat widget, shared inbox, 30-day chat history); 14-day free trial on paid plans. |
+| **[Dixa](https://www.dixa.com/)** | Customer-service platform combining conversations across email, chat, phone, and messaging channels with routing and analytics. | $89/agent/month (Growth, billed annually) | No permanent free plan; 30-day free trial / sandbox access with core omnichannel routing features. |
+| **[Gladly](https://www.gladly.com/)** | Customer-service platform built around customer-centric conversation histories across voice, email, chat, social, and messaging channels. | $150/hero/month (Hero package, 10 seat min, billed annually) | No permanent free plan; interactive sandbox / demo trial environment available upon request. |
+| **[Gainsight Customer Service](https://www.gainsight.com/)** | Customer-success and support platform for customer engagement, support workflows, knowledge, and customer-health operations. | $100/user/month ($1,200/user/year, billed annually) | No permanent free plan; 14-day free trial / sandbox environment available upon request. |
+| **[ProProfs Help Desk](https://www.proprofsdesk.com/)** | Cloud-based help desk platform offering ticketing, shared inboxes, knowledge bases, automation, and SLA management. | $19.99/user/month (Essentials, billed annually) or $0 (Free tier) | Free forever for 1 agent (capped at 100 tickets/month, basic ticketing and canned responses); 14-day free trial on paid plans. |
+| **[Spiceworks Cloud Help Desk](https://www.spiceworks.com/)** | Help desk and IT-support platform aimed at managing tickets, IT requests, users, devices, and internal service operations. | $0/month (Free core) or $6/agent/month (Premium ad-free) | Free forever with unlimited agents, unlimited tickets, and unlimited users (supported by in-app ads). |
+| **[SysAid](https://www.sysaid.com/)** | IT service management and help desk platform providing ticketing, asset management, automation, knowledge management, and AI. | $89/agent/month (Professional, billed annually) | No permanent free plan; 30-day free trial with full access to ITIL ticketing, asset management, and SysAid Copilot (no credit card required). |
+| **[ManageEngine ServiceDesk Plus](https://www.manageengine.com/products/service-desk/)** | ITSM/help desk platform covering incident management, service requests, asset management, knowledge bases, and reporting. | $16/technician/month (Cloud Standard, billed annually) or $0 (Free edition) | Free forever for up to 5 technicians (Standard Edition with incident management, self-service portal, and knowledge base); 30-day free trial on higher tiers. |
+| **[SolarWinds Service Desk](https://www.solarwinds.com/service-desk)** | Cloud IT service management platform providing incident, service-request, asset, knowledge, and workflow management. | $39/technician/month (Team tier, billed annually) | No permanent free plan; 30-day free trial with full access to incident tracking, service catalog, and knowledge base. |
+| **[TOPdesk](https://www.topdesk.com/)** | Service-management platform supporting incident management, service requests, knowledge management, and workflow automation. | $76/agent/month (Essential tier, billed annually) | No permanent free plan; 30-day free trial with access to incident management and self-service portal. |
+| **[HaloITSM](https://www.haloitsm.com/)** | IT service-management and help desk platform covering incident, request, problem, change, asset, and SLA workflows. | $49/agent/month (10-agent tier, billed annually) or $99/agent/month (single agent) | No permanent free plan; 30-day free trial with full platform access (all ITIL modules included, no credit card required). |
+| **[InvGate Service Desk](https://invgate.com/service-desk)** | IT service desk platform providing ticketing, workflow automation, knowledge management, self-service, and reporting. | $17/agent/month (Starter tier, billed annually) | No permanent free plan; 30-day free trial with full ticketing, automations, and reporting capabilities. |
+| **[JitBit HelpDesk](https://www.jitbit.com/helpdesk/)** | Help desk ticketing platform providing email-to-ticket workflows, knowledge bases, automation, and SLA management. | $24.92/month (Freelancer 1-agent plan, billed annually) or $29/month | No permanent free plan; 21-day free trial with full access to SaaS helpdesk, mobile apps, and email ticketing (no credit card required). |
+| **[UVdesk](https://www.uvdesk.com/)** | Customer-support/help desk platform focused on ticketing, knowledge bases, workflows, ecommerce integrations, and omnichannel support. | $11/agent/month (Standard plan, min 2 agents, billed annually) | Free self-hosted Open Source community edition; SaaS cloud plans provide a 30-day free trial with full feature access. |
+| **[Faveo Helpdesk](https://www.faveohelpdesk.com/)** | Help desk and customer-support platform providing ticket management, knowledge bases, automation, SLA handling, and self-service. | $9/agent/month (Startup Cloud, billed annually) or $0 (Freelancer plan) | Free forever Freelancer plan for up to 2 agents (basic ticketing and asset management); 15-day free trial on paid cloud tiers. |
 
 ## Open-Source GitHub Projects
 
